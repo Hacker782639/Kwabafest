@@ -1,0 +1,8 @@
+{
+  "name": "metamind-kwabafest-ai",
+  "version": "1.2.0",
+  "private": true,
+  "description": "METAMIND KWABAFEST 2026 with a compact Gemini AI chat panel",
+  "scripts": { "start": "node server.js", "check": "node --check server.js" },
+  "engines": { "node": ">=18" }
+}

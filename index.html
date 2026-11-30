@@ -1,0 +1,463 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>METAMIND — KWABAFEST 2026 | Metamorphosis</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:wght@400;600;700&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#171a17;color:#eee8dc;font-family:'DM Sans',sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{max-width:100%}button,input{font-family:inherit}
+.bar{background:#d2ed63;color:#171a17;padding:10px 16px;font:10px 'DM Mono',monospace;letter-spacing:.08em;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;text-align:center}
+.head{height:64px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff25;position:sticky;top:0;background:#171a17;z-index:50}
+.logo{font-weight:700;letter-spacing:.12em;font-size:15px}.logo small{display:block;font:9px 'DM Mono',monospace;color:#a8a79b;margin-top:3px;letter-spacing:.1em}
+.nav-desktop{display:none;gap:20px;font-size:13px}.nav-desktop a:hover{color:#d2ed63}
+.hamburger{background:none;border:1px solid #ffffff44;color:#fff;font-size:20px;padding:7px 11px;border-radius:8px;cursor:pointer}
+.mobile-menu{display:none;background:#202b20;border-bottom:1px solid #ffffff20;padding:14px 16px;position:sticky;top:64px;z-index:49}.mobile-menu a{display:block;padding:13px 6px;border-bottom:1px solid #ffffff14;font-size:15px}.mobile-menu a:last-child{border:0}.mobile-menu.show{display:block}
+.btn{display:inline-block;background:#d2ed63;color:#171a17;padding:15px 22px;font-size:13px;font-weight:700;margin-top:16px;border:0;cursor:pointer;border-radius:6px;text-align:center;width:100%}
+.btn2{display:inline-block;border:1px solid #d2ed63;color:#d2ed63;padding:14px 20px;font-size:13px;font-weight:700;margin-top:12px;border-radius:6px;text-align:center;width:100%}
+.btn-top{display:none}
+.hero{padding:42px 18px 28px;display:block;background:radial-gradient(ellipse at 50% 20%,#39412d,#171a17 70%)}
+.eyebrow,.kicker{font:10px 'DM Mono',monospace;letter-spacing:.12em;color:#d2ed63}
+h1{font:52px/0.98 'Playfair Display',serif;letter-spacing:-.03em;font-weight:500;margin:18px 0}h1 em{color:#d2ed63;font-style:italic}.lede{font:italic 20px 'Playfair Display',serif}.copy{color:#c5c6b8;font-size:14px;line-height:1.75}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.pill{border:1px solid #ffffff30;padding:8px 11px;font:10px 'DM Mono',monospace;border-radius:20px}
+.art{height:280px;display:grid;place-items:center;position:relative;margin-top:10px;overflow:hidden}.orbit{position:absolute;width:260px;height:175px;border:1px solid #d2ed6370;border-radius:50%;transform:rotate(-30deg)}.orbit:nth-child(2){width:220px;height:270px;transform:rotate(48deg);border-color:#bd5b3e99}.orbit:nth-child(3){width:170px;height:170px;border-style:dashed}.core{width:120px;height:140px;background:linear-gradient(145deg,#e0ebad,#899a5d);clip-path:polygon(50% 0,88% 15%,100% 52%,72% 100%,24% 90%,0 44%,17% 12%);display:grid;place-items:center;color:#263021;font:52px 'Playfair Display',serif}
+.count{background:#d2ed63;color:#171a17;padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:16px;font:10px 'DM Mono',monospace}.count b{display:block;font-size:20px;font-family:'Playfair Display',serif;margin-top:4px}
+section{padding:56px 18px}.intro{background:#eee8dc;color:#171a17}.statement{font:32px/1.15 'Playfair Display',serif;margin:0}.statement em{color:#718143}.aside{font-size:14px;line-height:1.85;color:#5d6056;margin-top:18px}
+.phil{display:grid;grid-template-columns:1fr;gap:14px;margin-top:28px}.phil div{background:#fff;padding:20px;border:1px solid #d8d3c4;border-radius:10px}.phil b{font:20px 'Playfair Display',serif}.phil p{font-size:13px;line-height:1.75;color:#5d6056}
+.timeline{display:grid;grid-template-columns:1fr;gap:14px;margin-top:16px}.tcard{background:#e8e2d2;padding:20px;border:1px solid #d8d3c4;border-radius:10px}.tcard b{font:24px 'Playfair Display',serif}.tcard p{font-size:13px;line-height:1.75;color:#5d6056}
+.experiences{background:#e5dfd2;color:#171a17}.sectionhead h2,.programme h2{font:36px/1.08 'Playfair Display',serif;font-weight:500;margin:14px 0}.sectionhead h2 em{color:#718143}.sectionhead p{font-size:13px;line-height:1.75;color:#67685e}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:28px;border-top:1px solid #c6c1b5;border-bottom:1px solid #c6c1b5}.card{padding:18px 12px 18px 0;margin-right:12px;min-height:210px;border-right:1px solid #c6c1b5;display:flex;flex-direction:column;justify-content:space-between}.card:nth-child(2n){border-right:0;margin-right:0;padding-left:12px}.card h3{font:19px 'Playfair Display',serif;margin:10px 0}.card p{font-size:12px;line-height:1.7;color:#696a60}.type{font:9px 'DM Mono',monospace;color:#8b613f}
+.colors{background:#1b241c;color:#eee8dc;margin-top:24px;padding:22px;border-radius:12px}.colors h3{font:24px 'Playfair Display',serif}.colors p{font-size:12px;line-height:1.75;color:#b8b9aa}
+.culture{display:grid;grid-template-columns:1fr;background:#c3a17d;color:#1b211b;padding:0}.culture-art{min-height:280px;display:grid;place-items:center;background:radial-gradient(circle,#e4c7a2,#9d7455)}.stamp{background:#273528;color:#e8dfca;padding:36px 30px;font:26px/.98 'Playfair Display',serif;text-align:center;transform:rotate(-6deg);box-shadow:12px 13px 0 #bd5b3e}.culture-copy{padding:42px 18px}.culture-copy h2{font:34px/1.1 'Playfair Display',serif}.culture p{font-size:13px;line-height:1.85;color:#373f32}
+.programme{background:#eee8dc;color:#171a17}.proggrid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:28px}.days{border-top:1px solid #c9c5b8}.day{display:flex;gap:14px;align-items:center;padding:16px 10px;border-bottom:1px solid #c9c5b8;width:100%;text-align:left;background:none;cursor:pointer;border-left:0;border-right:0;border-top:0}.day.active{background:#d9dfc5}.num{font:28px 'Playfair Display',serif;color:#77874b}.day b{font:17px 'Playfair Display',serif}.day small{display:block;font:9px 'DM Mono',monospace;color:#818276}.detail{background:#e0daca;padding:24px;border-radius:10px}.detail h3{font:28px 'Playfair Display',serif}.detail p{font-size:13px;line-height:1.75;color:#64665b}.note{border-top:1px solid #c4c0b2;padding-top:12px;margin-top:18px;font:9px/1.7 'DM Mono',monospace;color:#898779}
+.faq{display:grid;grid-template-columns:1fr;gap:14px;margin-top:28px}.faq div{background:#fff;padding:18px;border:1px solid #d8d3c4;border-radius:10px}.faq h4{margin:0 0 8px;font:17px 'Playfair Display',serif}.faq p{font-size:13px;line-height:1.75;color:#5d6056}
+.closing{text-align:center;padding:64px 18px;background:#202b20}.closing h2{font:42px/1.05 'Playfair Display',serif}.closing input{width:100%!important;margin:6px 0!important;padding:14px;border:0;border-radius:6px}
+footer{background:#141714;padding:32px 18px;font-size:11px;color:#a8a79b}.foot{display:flex;flex-direction:column;gap:12px}.sources{border-top:1px solid #ffffff25;margin-top:20px;padding-top:16px;line-height:1.8}.sources a{color:#d2ed63;margin-right:14px;display:inline-block;margin-top:6px}
+#aiBtn{position:fixed;right:14px;bottom:14px;z-index:99;background:#d2ed63;color:#171a17;border:0;padding:14px 16px;font-weight:700;cursor:pointer;border-radius:50px;box-shadow:0 10px 30px #00000055;font-size:13px}
+#aiBox{position:fixed;left:12px;right:12px;bottom:76px;top:auto;width:auto;height:56vh;max-height:520px;min-height:340px;background:#eee8dc;color:#171a17;border:1px solid #171a1720;border-radius:18px;overflow:hidden;display:none;z-index:100;box-shadow:0 12px 40px #00000055;flex-direction:column}
+#aiBox.show{display:flex}
+#aiHead{background:#171a17;color:#eee8dc;padding:14px 16px;font-weight:700;display:flex;justify-content:space-between;font-size:13px}
+#aiMsgs{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:10px;font-size:14px;line-height:1.6}
+.msg{padding:11px 13px;border-radius:12px;max-width:90%}.me{background:#d2ed63;align-self:flex-end}.bot{background:#fff;align-self:flex-start;border:1px solid #ddd}
+#aiInput{display:flex;border-top:1px solid #ddd;background:#fff;padding:8px;gap:6px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}#aiInput input{flex:1;border:1px solid #ddd;border-radius:20px;padding:12px 14px;outline:none;font-size:14px}#aiInput button{border:0;background:#171a17;color:#fff;padding:0 14px;cursor:pointer;border-radius:20px;font-size:15px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;padding:10px;background:#e8e2d2;overflow-x:auto}.chips button{border:1px solid #c9c5b8;background:#fff;padding:8px 12px;border-radius:20px;font-size:12px;cursor:pointer;white-space:nowrap}
+@media(min-width:700px){
+.head{padding:0 6%;height:78px}.nav-desktop{display:flex}.hamburger,.mobile-menu{display:none!important}.btn-top{display:inline-block;background:#d2ed63;color:#171a17;padding:11px 16px;font-size:12px;font-weight:700;border-radius:6px}
+.hero{padding:70px 8% 35px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}.btn,.btn2{width:auto}.btn2{margin-left:10px}
+h1{font-size:clamp(58px,8vw,100px)}.art{height:400px}.orbit{width:380px;height:245px}.orbit:nth-child(2){width:310px;height:380px}.orbit:nth-child(3){width:230px;height:230px}.core{width:150px;height:175px;font-size:64px}
+.count{display:flex;justify-content:space-between;padding:18px 8%}.count b{font-size:22px}
+section{padding:90px 9%}.introgrid{display:grid;grid-template-columns:1.4fr .6fr;gap:10%;align-items:end}.statement{font-size:clamp(36px,5vw,62px)}.aside{margin-top:0}
+.phil{grid-template-columns:repeat(3,1fr)}.timeline{grid-template-columns:repeat(3,1fr)}
+.sectionhead h2,.programme h2{font-size:clamp(42px,5vw,64px)}.cards{grid-template-columns:repeat(4,1fr)}.card{min-height:260px;padding:24px 18px 25px 0;margin-right:18px}.card:nth-child(2n){border-right:1px solid #c6c1b5;margin-right:18px;padding-left:0}.card:last-child{border:0}.card h3{font-size:24px}
+.colors{padding:30px;display:grid;grid-template-columns:1fr auto;gap:20px}.colors h3{font-size:26px}
+.culture{grid-template-columns:1fr 1fr}.culture-art{min-height:500px}.stamp{padding:48px 40px;font-size:30px}.culture-copy{padding:75px 12%}.culture-copy h2{font-size:clamp(42px,5vw,64px)}
+.proggrid{grid-template-columns:1fr 1fr;gap:10%}.faq{grid-template-columns:1fr 1fr}
+.closing{padding:90px 20px}.closing h2{font-size:clamp(48px,6vw,78px)}.closing input{width:240px!important}
+.foot{flex-direction:row;justify-content:space-between}
+#aiBtn{right:18px;bottom:18px}#aiBox{left:auto;right:18px;bottom:80px;width:380px;height:560px;max-height:72vh;min-height:360px;border-radius:16px}
+#aiMsgs{height:auto;min-height:0;flex:1}
+}
+
+/* METAMIND LIVE EXPERIENCE */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.orbit { animation: orbitFloat 12s ease-in-out infinite alternate; }
+.orbit:nth-child(2) { animation-duration: 16s; animation-direction: alternate-reverse; }
+.orbit:nth-child(3) { animation: orbitPulse 5s ease-in-out infinite; }
+.core { animation: coreFloat 4s ease-in-out infinite; }
+@keyframes orbitFloat {
+  from { rotate: -8deg; scale: .96; }
+  to { rotate: 8deg; scale: 1.04; }
+}
+@keyframes orbitPulse {
+  0%,100% { scale: .94; opacity: .55; }
+  50% { scale: 1.08; opacity: 1; }
+}
+@keyframes coreFloat {
+  0%,100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+}
+.btn, .btn2, .btn-top, #aiBtn, .chips button, #aiInput button, .day {
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+.btn:active, .btn2:active, .btn-top:active, #aiBtn:active,
+.chips button:active, #aiInput button:active, .day:active {
+  transform: scale(.96);
+}
+.btn:hover, #aiBtn:hover { box-shadow: 0 8px 24px #0003; transform: translateY(-2px); }
+.msg { animation: messageIn .25s ease both; }
+@keyframes messageIn {
+  from { opacity: 0; transform: translateY(8px) scale(.99); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.msg.typing {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 58px;
+  min-height: 40px;
+}
+.typing-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #718143;
+  animation: typingBounce .8s infinite ease-in-out;
+}
+.typing-dot:nth-child(2) { animation-delay: .15s; }
+.typing-dot:nth-child(3) { animation-delay: .3s; }
+@keyframes typingBounce {
+  0%,60%,100% { transform: translateY(0); opacity: .45; }
+  30% { transform: translateY(-5px); opacity: 1; }
+}
+#aiBtn { animation: askPulse 3s ease-in-out infinite; }
+@keyframes askPulse {
+  0%,100% { box-shadow: 0 10px 30px #00000055; }
+  50% { box-shadow: 0 10px 30px #d2ed6340, 0 0 0 5px #d2ed6318; }
+}
+#aiBox.show { animation: chatOpen .25s ease both; }
+@keyframes chatOpen {
+  from { opacity: 0; transform: translateY(14px) scale(.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+button:disabled { opacity: .6; cursor: wait; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+}
+
+
+/* MOVING FESTIVAL ANNOUNCEMENT */
+.bar {
+  display:block;
+  overflow:hidden;
+  white-space:nowrap;
+  padding:10px 0;
+}
+.bar-track {
+  display:flex;
+  width:max-content;
+  animation:festivalTicker 28s linear infinite;
+  will-change:transform;
+}
+.bar-group {
+  display:flex;
+  flex-shrink:0;
+  align-items:center;
+  gap:34px;
+  padding-right:34px;
+}
+.bar-group span { white-space:nowrap; }
+.bar:hover .bar-track { animation-play-state:paused; }
+@keyframes festivalTicker {
+  from { transform:translateX(0); }
+  to { transform:translateX(-50%); }
+}
+@media (prefers-reduced-motion:reduce) {
+  .bar-track { animation:none; }
+}
+
+#cd {
+  display:inline-block;
+  font:600 clamp(13px, 4vw, 17px) 'DM Mono', monospace;
+  letter-spacing:-.07em;
+  white-space:nowrap;
+}
+@media(min-width:700px){
+  #cd { font-size:18px; letter-spacing:-.04em; }
+}
+
+/* METAMIND CHAT POLISH — preserves the existing festival palette and layout */
+.chips{display:block;position:relative;overflow:hidden;padding:10px 0;background:#e8e2d2;white-space:nowrap;touch-action:pan-y}
+.chips:before,.chips:after{content:"";position:absolute;top:0;bottom:0;width:18px;z-index:2;pointer-events:none}
+.chips:before{left:0;background:linear-gradient(90deg,#e8e2d2,transparent)}.chips:after{right:0;background:linear-gradient(270deg,#e8e2d2,transparent)}
+.chips-track{display:flex;width:max-content;align-items:center;animation:metaChipFlow 34s linear infinite;will-change:transform}
+.chips-group{display:flex;flex-shrink:0;align-items:center;gap:7px;padding:0 7px}
+.chips-group button,.chips-group span{border:1px solid #c9c5b8;background:#fff;color:#25291f;padding:8px 12px;border-radius:20px;font-size:12px;cursor:pointer;white-space:nowrap;transition:transform .2s,border-color .2s,background .2s}
+.chips-group button:active{transform:scale(.95);background:#d2ed63;border-color:#9eaf4a}
+.chips-group button:hover{border-color:#8c9d4e;background:#f8f9ed}
+.chips:hover .chips-track,.chips:focus-within .chips-track,.chips:active .chips-track{animation-play-state:paused}
+@keyframes metaChipFlow{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.msg{animation:metaMessageIn .22s ease both;overflow-wrap:anywhere}
+.bot{max-width:94%;line-height:1.72;box-shadow:0 2px 10px #171a1709}
+.me{max-width:86%;line-height:1.55}
+.bot h2,.bot h3{font-family:'Playfair Display',serif;font-weight:500;line-height:1.2;margin:14px 0 7px;color:#283322}
+.bot h2{font-size:22px}.bot h3{font-size:18px}.bot p{margin:7px 0}.bot ul,.bot ol{padding-left:21px;margin:8px 0}.bot li{margin:5px 0}.bot strong{color:#27351e}.bot a{color:#536d24;text-decoration:underline;text-underline-offset:3px;font-weight:700}.bot blockquote{border-left:3px solid #a6bd50;margin:10px 0;padding:5px 10px;color:#606456;background:#f7f6ef}.bot hr{border:0;border-top:1px solid #e3e0d6;margin:12px 0}
+.research-status{display:flex;align-items:center;gap:8px;color:#596345;font:10px 'DM Mono',monospace;letter-spacing:.06em;padding:2px 0 5px}
+.research-pulse{width:7px;height:7px;border-radius:50%;background:#8ca43e;box-shadow:0 0 0 0 #8ca43e55;animation:researchPulse 1.4s infinite}
+@keyframes researchPulse{70%{box-shadow:0 0 0 7px #8ca43e00}100%{box-shadow:0 0 0 0 #8ca43e00}}
+@keyframes metaMessageIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+#aiInput input:focus{border-color:#a2b84d;box-shadow:0 0 0 3px #d2ed6338}
+#aiInput button{transition:transform .18s,background .18s}#aiInput button:active{transform:scale(.94)}
+@media(prefers-reduced-motion:reduce){.chips-track{animation:none}.msg{animation:none}.research-pulse{animation:none}}
+
+
+/* Accessible responsive tables inside METAMIND answers */
+.ai-table-wrap{width:100%;overflow-x:auto;margin:12px 0;border:1px solid rgba(120,130,90,.24);border-radius:12px;-webkit-overflow-scrolling:touch}
+.ai-table{width:100%;min-width:420px;border-collapse:collapse;font-size:13px;line-height:1.5}
+.ai-table th{background:rgba(130,145,75,.14);font-weight:700;text-align:left;color:inherit}
+.ai-table th,.ai-table td{padding:10px 12px;border-bottom:1px solid rgba(120,130,90,.18);vertical-align:top}
+.ai-table tbody tr:last-child td{border-bottom:0}
+.ai-divider{border:0;border-top:1px solid rgba(120,130,90,.3);margin:14px 0}
+</style></head><body>
+<div class="bar">
+  <div class="bar-track">
+    <div class="bar-group">
+      <span>ILORIN, KWARA STATE / 02—05 DECEMBER 2026</span>
+      <span>✳ FREE & OPEN TO ALL</span>
+      <span>✳ 3RD EDITION</span>
+      <span>✳ METAMORPHOSIS IN THE AGE OF AI</span>
+    </div>
+    <div class="bar-group" aria-hidden="true">
+      <span>ILORIN, KWARA STATE / 02—05 DECEMBER 2026</span>
+      <span>✳ FREE & OPEN TO ALL</span>
+      <span>✳ 3RD EDITION</span>
+      <span>✳ METAMORPHOSIS IN THE AGE OF AI</span>
+    </div>
+  </div>
+</div>
+<header class="head"><a class="logo" href="#top">METAMIND<small>KWABAFEST 2026</small></a><nav class="nav-desktop"><a href="#idea">The Idea</a><a href="#experiences">Experiences</a><a href="#programme">Programme</a><a href="#faq">FAQ</a><a href="#register">Register</a></nav><a class="btn-top" href="#register">GET FREE PASS ↗</a><button class="hamburger" onclick="toggleMenu()">☰</button></header>
+<div class="mobile-menu" id="mmenu"><a href="#idea" onclick="toggleMenu()">The Idea</a><a href="#experiences" onclick="toggleMenu()">Experiences</a><a href="#programme" onclick="toggleMenu()">Programme</a><a href="#faq" onclick="toggleMenu()">FAQ</a><a href="#register" onclick="toggleMenu()">Get Free Pass ↗</a></div>
+
+<section class="hero" id="top"><div><div class="eyebrow">KWARA BOOKS & ARTS FESTIVAL • A FESTIVAL OF IDEAS, CULTURE & POSSIBILITY</div><h1>We are<br><em>becoming</em><br>something new.</h1><p class="lede">Metamorphosis in the Age of AI.</p><p class="copy">What happens when human imagination meets a world changing faster than ever? For four days in Ilorin, we return to our stories, question the present, and create new ways forward — with books, art, performance, conversation and technology.</p><div class="pills"><span class="pill">02—05 DEC 2026</span><span class="pill">VIRTUAL + PHYSICAL</span><span class="pill">CURATED BY TOLANI JIMOH</span></div><a class="btn" href="#programme">ENTER THE EXPERIENCE ↗</a><a class="btn2" href="#idea">WHY METAMORPHOSIS?</a></div><div class="art"><div class="orbit"></div><div class="orbit"></div><div class="orbit"></div><div class="core">人</div><div style="position:absolute;top:12px;right:0;font:9px 'DM Mono',monospace">THE HUMAN ELEMENT / 01</div><div style="position:absolute;bottom:8px;left:0;font:9px 'DM Mono',monospace">HERITAGE × IMAGINATION × INTELLIGENCE</div></div></section>
+
+<div class="count"><div>TIME UNTIL OPENING<br><b id="cd" aria-live="off">—</b></div><div>EDITIONS<br><b>3RD</b></div><div>PAST ATTENDEES<br><b>5,000+</b></div><div>ENTRY<br><b>FREE</b></div></div>
+
+<section class="intro" id="idea"><div class="kicker">01 / THE IDEA</div><div class="introgrid"><p class="statement">The future is not a place we arrive at. <em>It is something we make.</em></p><p class="aside"><b>METAMIND</b> brings the human story into conversation with artificial intelligence. Not to replace what came before, but to ask what can grow from it.<br><br><i>“This year’s theme ‘Metamorphosis’ seeks to challenge the rebirth of art in this age of AI.”</i> — Tolani Jimoh, Curator 2026</p></div>
+<div class="phil"><div><b>01 / REMEMBER</b><p>The human story comes first. Kwara books, poetry, songs, craft and history. AI cannot invent the Kwara story — it belongs to the people. We tell our story first, in our own voice.</p></div><div><b>02 / REIMAGINE</b><p>AI acts as a mirror, not a master. A writer writes a poem, AI suggests three endings, and the writer chooses. An artist draws a market, AI turns it into animation, and the artist decides the colour and meaning.</p></div><div><b>03 / REMAKE</b><p>Humans and AI create together. AI is an assistant, not the author. The human holds the pen last. If AI writes alone, it has no soul. If a human uses AI well, the work grows bigger.</p></div></div>
+<div class="timeline"><div class="tcard"><small>2022 • 1ST EDITION</small><b>Stories From Scratch</b><p>Founded by Poetry In A Million Voices (PIAM). 24-26 August 2022, a 3-day hybrid festival. Opening at Kwara State Library, evening performances at Kwara State Council for Arts and Culture.</p></div><div class="tcard"><small>2024 • 2ND EDITION</small><b>Transcendence</b><p>Led by Director Hussein Abdulbasit. Panels on record-keeping, data, heritage, economy and mastering your art. Governor AbdulRahman AbdulRazaq delivered the keynote.</p></div><div class="tcard"><small>2026 • 3RD EDITION</small><b>Metamorphosis</b><p>Curated by Tolani Jimoh, a lawyer and artist, for depth and connection in a changing digital world. The rebirth of art in the age of AI. Announced 6 November 2026.</p></div></div></section>
+
+<section class="experiences" id="experiences"><div class="sectionhead"><div><div class="kicker">02 / WHAT TO EXPECT</div><h2>Many ways to<br><em>experience change.</em></h2></div><p>Ideas do not live in one discipline. Explore where stories, art, science and technology meet — books, conversations, literary competitions, exhibitions, performances and workshops.</p></div><div class="cards"><article class="card"><div><div class="type">LITERATURE</div><h3>Stories that shape us</h3><p>Book chats, readings, literary competitions and meet-the-author moments carrying Kwara stories into the future.</p></div><span>↗</span></article><article class="card"><div><div class="type">ART & CULTURE</div><h3>A living archive</h3><p>Visual languages, sounds, craft and heritage that make a place memorable. Plus performances all weekend.</p></div><span>↗</span></article><article class="card"><div><div class="type">SCIENCE & INNOVATION</div><h3>The curious mind</h3><p>Workshops where discovery meets imagination — AI, creativity, and the questions of tomorrow, explained in plain language.</p></div><span>↗</span></article><article class="card"><div><div class="type">CONVERSATIONS</div><h3>The next chapter</h3><p>Writers, artists, technologists and young thinkers challenging one another — and you.</p></div><span>↗</span></article></div><div class="colors"><div><div class="kicker">FEATURED EXHIBITION • COLORS OF KWARA</div><h3>See Kwara in full colour.</h3><p>The 2026 art exhibition <b>“Colors of Kwara”</b> will be held in collaboration with <b>Creative Community (2C)</b>, an art community based in Ilorin. Expect painting, photography, mixed media and new work asking what Kwara looks like when it is reborn.</p></div></div></section>
+
+<section class="culture"><div class="culture-art"><div class="stamp">KWARA<br>IS A<br>STORY</div></div><div class="culture-copy"><div class="kicker">03 / ROOTED IN KWARA</div><h2>Before we imagine what's next, we <em>remember who we are.</em></h2><p>KWABAFEST — the Kwara Books and Arts Festival — grew from a desire to tell the stories of Kwara and give its creative voices a platform.</p><p>Its history points to literature, poetry, visual art, music, performance, cultural heritage, conversations and youth creativity. METAMIND builds on that foundation — it does not turn the festival into a technology conference.</p><p><b>Why Ilorin?</b> Home to the Visual Arts Centre, Ilorin Innovation Hub, Film Factory, Garment Factory, universities, poets, filmmakers and a young creative scene that has put Kwara on Nigeria’s cultural map.</p></div></section>
+
+<section class="programme" id="programme"><div class="kicker">04 / THE FESTIVAL WINDOW</div><h2>Four days.<br><em>Room to become.</em></h2><p style="color:#647044;font:10px 'DM Mono',monospace">02—05 DECEMBER 2026 / ILORIN • VIRTUAL DAYS 02-03 / PHYSICAL DAYS 04-05 IN ONE LOCATION</p><div class="proggrid"><div class="days" id="days"></div><div class="detail"><div class="kicker" id="tag" style="color:#78864b">DAY 02 / WEDNESDAY • VIRTUAL</div><h3 id="title">The opening</h3><p id="desc">An invitation to look again at the stories, ideas and possibilities that shape us. Virtual opening, welcome from the curator, and first conversations on Metamorphosis.</p><div class="note">What to expect: Opening conversations • Virtual readings • Community welcome<br>Illustrative journey — official timetable, venue, guests and registration to be confirmed by organisers.</div></div></div>
+<div class="faq" id="faq"><div><h4>Is it free?</h4><p>Yes. The organisers have said: “As usual, the event is free and open to all.”</p></div><div><h4>Do I need to be a writer?</h4><p>No. If you love books, art, music, film, technology or you are simply curious — this is for you.</p></div><div><h4>Can I join online?</h4><p>Yes. Days 1 and 2 (02-03 December) are virtual. The physical gathering will hold in one location on the later days.</p></div><div><h4>Who is it for?</h4><p>Students, writers, artists, teachers, tech enthusiasts, families and anyone who wants to see Kwara’s next chapter.</p></div></div></section>
+
+<section class="closing" id="register"><div class="kicker">THE NEXT CHAPTER IS OPEN</div><h2>What will you<br><em>make of tomorrow?</em></h2><p>Come curious. Leave changed.</p><form onsubmit="event.preventDefault();document.getElementById('ok').textContent='Thank you! We will share the official link and venue once the organisers confirm them. Come curious.';this.reset();"><input required type="text" placeholder="Your name"><input required type="email" placeholder="Your email"><br><button class="btn" type="submit">RESERVE MY FREE PASS ↗</button><p id="ok" style="font:11px 'DM Mono',monospace;color:#d2ed63"></p></form><p style="font:10px 'DM Mono',monospace;color:#a8a79b">No spam. Just festival updates. Official details are subject to organiser confirmation.</p></section>
+<footer><div class="foot"><b>METAMIND / KWABAFEST 2026</b><span>A digital front door for Kwara's stories, creativity and cultural imagination.</span><span>Curator: Tolani Jimoh • Director: Hussein Abdulbasit</span></div><div class="sources">Sources: KWABAFEST 3rd edition announcement — theme, dates, curator, Colors of Kwara & 2C collaboration. History from published KWABAFEST reporting (2022 Stories From Scratch, 2024 Transcendence).<br><a href="https://thesatcommedianews.com" target="_blank">2026 announcement ↗</a><a href="https://www.kwaramoc.com.ng/2024/02/gov-abdulrazaq-keynotes-kwara-book.html" target="_blank">2024 festival report ↗</a><a href="https://bookoclock.medium.com/kwara-state-set-to-hold-first-book-and-arts-festival-65a3e8ac2efa" target="_blank">2022 festival background ↗</a></div></footer>
+
+<button id="aiBtn" onclick="toggleAI()">🎙️ Ask METAMIND</button>
+<div id="aiBox">
+  <div id="aiHead"><span>METAMIND AI • KWABAFEST 2026</span><span style="cursor:pointer" onclick="toggleAI()">✕</span></div>
+  <div class="chips" aria-label="Suggested questions">
+    <div class="chips-track">
+      <div class="chips-group">
+        <button onclick="quickAsk('When is KWABAFEST?')">📅 Date</button>
+        <button onclick="quickAsk('Is it free?')">🎟️ Free?</button>
+        <button onclick="quickAsk('What is the programme?')">📖 Programme</button>
+        <button onclick="quickAsk('How will METAMIND bring the human story into conversation with AI?')">🧠 Human + AI</button>
+        <button onclick="quickAsk('Tell me about Colors of Kwara')">🎨 Colors of Kwara</button>
+        <button onclick="quickAsk('Tell me the history of KWABAFEST')">📚 History</button>
+        <button onclick="quickAsk('Find the latest verified KWABAFEST 2026 updates and cite your sources')">🔎 Latest updates</button>
+      </div>
+      <div class="chips-group" aria-hidden="true">
+        <span>📅 Date</span><span>🎟️ Free?</span><span>📖 Programme</span><span>🧠 Human + AI</span><span>🎨 Colors of Kwara</span><span>📚 History</span><span>🔎 Latest updates</span>
+      </div>
+    </div>
+  </div>
+  <div id="aiMsgs"><div class="msg bot">Hi! I'm METAMIND AI 👋 Ask me about KWABAFEST 2026, its programme, theme, history and activities.</div></div>
+  <div id="aiInput"><input id="aiText" placeholder="Ask about KWABAFEST..." onkeydown="if(event.key==='Enter') sendAI()"><button onclick="voiceAI()">🎙️</button><button onclick="sendAI()">Send</button></div>
+</div>
+
+<script>
+
+function initScrollReveals(){
+  const items = document.querySelectorAll(
+    'section, .count, footer, .card, .phil > div, .tcard, .faq > div, .colors, .culture-art, .culture-copy'
+  );
+  items.forEach((el, index) => {
+    el.classList.add('reveal');
+    el.style.transitionDelay = (index % 4) * 70 + 'ms';
+  });
+
+  if (!('IntersectionObserver' in window)) {
+    items.forEach(el => el.classList.add('visible'));
+    return;
+  }
+
+  const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+
+  items.forEach(el => observer.observe(el));
+}
+
+function toggleMenu(){document.getElementById('mmenu').classList.toggle('show')}
+const entries=[['02','WEDNESDAY • VIRTUAL','The opening','An invitation to look again at the stories, ideas and possibilities that shape us. Virtual opening, welcome from the curator, and first conversations on Metamorphosis.'],['03','THURSDAY • VIRTUAL','The exchange','Conversations across literature, art, culture, science and emerging technology. Online panels, readings and workshops.'],['04','FRIDAY • PHYSICAL','The making','Creative encounters, Colors of Kwara exhibition, workshops and new ways to imagine what comes next — in person in Ilorin.'],['05','SATURDAY • PHYSICAL','The becoming','A celebration of voices, performances, shared discoveries and the future we choose to create. Closing and community.']];
+const root=document.getElementById('days');entries.forEach((e,i)=>{let b=document.createElement('button');b.className='day'+(!i?' active':'');b.innerHTML='<span class="num">'+e[0]+'</span><span><small>'+e[1]+'</small><b>'+e[2]+'</b></span><span>↗</span>';b.onclick=()=>{document.querySelectorAll('.day').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById('tag').textContent='DAY '+e[0]+' / '+e[1];document.getElementById('title').textContent=e[2];document.getElementById('desc').textContent=e[3]};root.appendChild(b)});
+const target=new Date('2026-12-02T09:00:00');
+
+function updateCountdown(){
+  const now = new Date();
+  const remaining = target - now;
+  const display = document.getElementById('cd');
+
+  if (remaining <= 0) {
+    display.textContent = 'OPENING NOW';
+    return;
+  }
+
+  const days = Math.floor(remaining / 86400000);
+  const hours = Math.floor((remaining % 86400000) / 3600000);
+  const minutes = Math.floor((remaining % 3600000) / 60000);
+  const seconds = Math.floor((remaining % 60000) / 1000);
+
+  const pad = n => String(n).padStart(2, '0');
+  display.textContent =
+    pad(days) + 'd ' +
+    pad(hours) + 'h ' +
+    pad(minutes) + 'm ' +
+    pad(seconds) + 's';
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+function toggleAI(){document.getElementById('aiBox').classList.toggle('show')}
+const chatHistory=[];
+let sending=false;
+function escapeHTML(value){return value.replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))}
+function renderAIText(value){
+  let s=escapeHTML(value.replace(/\r/g,''));
+  s=s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener noreferrer">$1 ↗</a>');
+  s=s.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/`([^`]+)`/g,'<code>$1</code>');
+  s=s.replace(/^### (.+)$/gm,'<h3>$1</h3>').replace(/^## (.+)$/gm,'<h2>$1</h2>');
+  s=s.replace(/^&gt; (.+)$/gm,'<blockquote>$1</blockquote>').replace(/^[-*] (.+)$/gm,'<li>$1</li>');
+  s=s.replace(/(?:<li>[\s\S]*?<\/li>\n?)+/g,m=>'<ul>'+m+'</ul>');
+  // Render Markdown tables as responsive HTML tables.
+  s=s.replace(/(^\|[^\n]+\|\r?\n\|[\s:|\-]+\|(?:\r?\n\|[^\n]*\|)*)/gm,block=>{
+    const lines=block.trim().split(/\r?\n/).filter(Boolean);
+    const cells=line=>line.trim().replace(/^\|/,'').replace(/\|$/,'').split('|').map(x=>x.trim());
+    const head=cells(lines[0]);
+    const rows=lines.slice(2).map(cells);
+    return '<div class=\"ai-table-wrap\"><table class=\"ai-table\"><thead><tr>'+head.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+head.map((_,i)=>'<td>'+(row[i]||'')+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+  });
+  s=s.replace(/^(\d+)\. (.+)$/gm,'<li>$2</li>');
+  s=s.replace(/^(?:---|\*\*\*)$/gm,'<hr class=\"ai-divider\">');
+  s=s.split(/\n{2,}/).map(part=>{part=part.trim();if(!part)return '';if(/^<(h2|h3|ul|blockquote|div class=\"ai-table-wrap\"|hr)/.test(part))return part;return '<p>'+part.replace(/\n/g,'<br>')+'</p>'}).join('');
+  return s;
+}
+function addMsg(t,who){let d=document.createElement('div');d.className='msg '+who;if(who==='bot')d.innerHTML=renderAIText(t);else d.textContent=t;let m=document.getElementById('aiMsgs');m.appendChild(d);m.scrollTop=m.scrollHeight;return d}
+function quickAsk(q){document.getElementById('aiText').value=q;sendAI()}
+function setBusy(value){sending=value;const input=document.getElementById('aiText');const buttons=document.querySelectorAll('#aiInput button');input.disabled=value;buttons.forEach(b=>b.disabled=value);}
+function scrollToRelevant(q){const l=q.toLowerCase();if(l.includes('programme')||l.includes('program')||l.includes('schedule'))document.getElementById('programme').scrollIntoView({behavior:'smooth'});else if(l.includes('register')||l.includes('pass')||l.includes('free')||l.includes('ticket'))document.getElementById('register').scrollIntoView({behavior:'smooth'});else if(l.includes('idea')||l.includes('theme'))document.getElementById('idea').scrollIntoView({behavior:'smooth'});}
+
+async function askGemini(q, bubble){
+  let response;
+  try {
+    response = await fetch('/api/chat', {
+      method: 'POST',
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({message:q, history:chatHistory.slice(-10)}),
+      signal: AbortSignal.timeout(120000)
+    });
+  } catch(e) {
+    throw new Error(e.name === 'TimeoutError'
+      ? 'That took too long. Try again.'
+      : 'Can’t reach the AI server. Keep Termux running and open localhost:3000.');
+  }
+
+  if (!response.ok) {
+    let message = 'METAMIND is unavailable. Try again.';
+    try { const data = await response.json(); message = data.error || message; } catch {}
+    throw new Error(message);
+  }
+  if (!response.body) throw new Error('Your browser does not support streamed replies.');
+
+  const reader = response.body.getReader();
+  const decoder = new TextDecoder();
+  let buffer = '';
+  let answer = '';
+  let firstText = true;
+
+  async function consume(block) {
+    const line = block.split(/\r?\n/).find(x => x.startsWith('data:'));
+    if (!line) return;
+    const raw = line.slice(5).trim();
+    if (!raw || raw === '[DONE]') return;
+
+    const data = JSON.parse(raw);
+    if (data.error) throw new Error(data.error);
+
+    if (data.text) {
+      if (firstText) {
+        firstText = false;
+        bubble.classList.remove('typing');
+        bubble.replaceChildren();
+      }
+      answer += data.text;
+      bubble.innerHTML = renderAIText(answer);
+      const box = document.getElementById('aiMsgs');
+      box.scrollTop = box.scrollHeight;
+    }
+  }
+
+  try {
+    while (true) {
+      const {value, done} = await reader.read();
+      if (done) break;
+      buffer += decoder.decode(value, {stream:true});
+      const blocks = buffer.split(/\r?\n\r?\n/);
+      buffer = blocks.pop() || '';
+      for (const block of blocks) await consume(block);
+    }
+    if (buffer.trim()) await consume(buffer);
+  } catch(e) {
+    throw e;
+  }
+
+  if (!answer.trim()) throw new Error('METAMIND returned an empty reply. Please try again.');
+
+  chatHistory.push(
+    {role:'user', parts:[{text:q}]},
+    {role:'model', parts:[{text:answer}]}
+  );
+  return answer;
+}
+
+async function sendAI(){
+  const input = document.getElementById('aiText');
+  if (sending || !input.value.trim()) return;
+
+  const q = input.value.trim();
+  addMsg(q, 'me');
+  input.value = '';
+  setBusy(true);
+
+  const pending = addMsg('', 'bot');
+  pending.classList.add('typing');
+  const isResearch = /kwabafest|kwara book|festival|programme|program|venue|latest|update|speaker|guest|registration|ticket|exhibition|ilorin|timetable|schedule|organiser|organizer/i.test(q);
+  pending.innerHTML = isResearch
+    ? '<div class="research-status"><span class="research-pulse"></span> CHECKING PUBLIC SOURCES</div><span class="typing-dot"></span><span class="typing-dot"></span><span class="typing-dot"></span>'
+    : '<span class="typing-dot"></span><span class="typing-dot"></span><span class="typing-dot"></span>';
+
+  try {
+    const answer = await askGemini(q, pending);
+    scrollToRelevant(q);
+  } catch(e) {
+    pending.classList.remove('typing');
+    pending.textContent = e.message || 'METAMIND is unavailable. Try again.';
+  } finally {
+    setBusy(false);
+    input.focus();
+  }
+}
+function voiceAI(){try{let Rec=window.SpeechRecognition||window.webkitSpeechRecognition;if(!Rec){addMsg('Your browser does not support voice input. Please type your question instead.','bot');return}let r=new Rec();r.lang='en-GB';r.interimResults=false;r.maxAlternatives=1;r.onresult=(e)=>{document.getElementById('aiText').value=e.results[0][0].transcript;sendAI()};r.onerror=()=>addMsg('Voice input was not clear. Please try again or type your question.','bot');r.start();addMsg('Listening… speak now.','bot');}catch(e){addMsg('Voice input is unavailable in this browser. Please type your question.','bot')}}
+
+
+initScrollReveals();
+</script></body></html>
